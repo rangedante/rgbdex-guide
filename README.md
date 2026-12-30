@@ -17,13 +17,17 @@
 - SELL（卖出）
 - 常见问题与解决方法
 
-## 教程下载
 
-[PDF 图文教程 — Releases](https://github.com/rangedante/rgbdex-guide/releases)
+## 教程阅读与下载
+
+- [在线阅读（推荐）](https://rangedante.github.io/rgbdex-guide/)
+- [PDF 离线下载](https://github.com/rangedante/rgbdex-guide/releases/latest)
 
 当前版本：v0.3
 
-54 页，74 张实测截图，包含操作位置标注。
+支持电脑和手机直接阅读，无需下载。
+
+
 
 ## 官方入口
 
